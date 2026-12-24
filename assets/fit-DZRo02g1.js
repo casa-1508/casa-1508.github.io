@@ -1,0 +1,1 @@
+var e=(e,t,n=[9,9,9])=>(r,i)=>{let a=[i.w,i.d,i.h],o=Math.min(1,...a.map((e,n)=>e/t[n])),s=o<1?o:Math.max(1,...a.map((e,t)=>e/n[t]));if(s===1)return e(r,i);let[c,l,u]=a.map((e,r)=>Math.min(n[r],Math.max(t[r],e/s)));r.with([s,0,0,0,0,s,0,0,0,0,s,0],()=>e(r,{...i,w:c,d:l,h:u}))};export{e as t};

@@ -1,0 +1,1 @@
+import{i as e}from"./spec-CLul3duU.js";import"./cars-BcrEaDwW.js";var t=t=>e(t).map(e=>({id:e.id,size:{length:e.length,width:e.width,base:e.wheelBase,rear:e.axles[1]},stand:{x:e.at[0],y:e.at[1],yaw:e.rot-90},path:e.path})),n=e=>`the ${e.replace(/^the /i,``).replace(/^\p{Lu}(?=\p{Ll})/u,e=>e.toLowerCase())}`,r=e=>e[0].toUpperCase()+e.slice(1);export{r as n,t as r,n as t};

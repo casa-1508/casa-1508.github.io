@@ -1,0 +1,1 @@
+function e(e){let t=new Map(e.rooms.map(t=>{let n=e.objects.filter(e=>e.room===t.id),r=n.filter(e=>/sofa|couch|sectional|armchair/.test(e.type)).length,i=t.floor.type===`concrete`||!!t.finish;return[t.id,t.area*(1+Math.min(12,n.length)/6)*(1+Math.min(3,r))*(i?.05:1)]}));return e.rooms.filter(e=>!e.outdoor&&!e.void).sort((e,n)=>t.get(n.id)-t.get(e.id))}export{e as t};
