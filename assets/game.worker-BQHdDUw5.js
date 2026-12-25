@@ -1,0 +1,1 @@
+import{t as e}from"./service-ujS6ogG3.js";var t=e(e=>self.postMessage(e));self.onmessage=e=>t(e.data);
