@@ -1,0 +1,1 @@
+import"./base-BBS5-wF6.js";Uint8Array.from({length:65536},(e,t)=>{let n=t/65535;return Math.round((n<=.0031308?n*12.92:1.055*n**(1/2.4)-.055)*255)});
