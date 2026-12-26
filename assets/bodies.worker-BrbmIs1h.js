@@ -1,0 +1,1 @@
+import{t as e}from"./drawn-DBOy4Idh.js";self.onmessage=t=>{let{no:n}=t.data,r=self.postMessage.bind(self);e(t.data).then(({out:e,move:t})=>r({no:n,out:e},t)).catch(e=>r({no:n,error:e instanceof Error?e.message:String(e)}))};

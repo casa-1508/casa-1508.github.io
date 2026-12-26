@@ -1,0 +1,1 @@
+var e={usual:0,chip:1,fine:2,new:3,gravel:4,pebble:5,blacktop:6,brick:7,concrete:8};function t(e,t){let n=e?.[t],r=n&&typeof n==`object`?n:{kind:n,color:e?.[`${t}_color`]};return{...r.kind===void 0?{}:{kind:r.kind},...typeof r.color==`string`&&/^#(?:[0-9a-f]{3}|[0-9a-f]{6})$/i.test(r.color)?{color:r.color}:{}}}export{t as n,e as t};
