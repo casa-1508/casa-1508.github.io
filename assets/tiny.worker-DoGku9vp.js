@@ -1,0 +1,1 @@
+import{n as e,t}from"./host-BUewuhwG.js";var n=new t;self.onmessage=t=>{let r=self.postMessage.bind(self);try{r({no:t.data.no,v:e(n,t.data)})}catch(e){r({no:t.data.no,error:String(e)})}};

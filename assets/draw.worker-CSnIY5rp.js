@@ -1,0 +1,1 @@
+import{n as e,r as t}from"./sounds-eON_kVId.js";self.onmessage=n=>{let r=self.postMessage.bind(self);if(`sound`in n.data){let t=e(n.data.sound);r({no:n.data.no,out:t},[t.buffer]);return}let i=t(n.data);r({no:n.data.no,out:i},i.flatMap(e=>[e.pos,e.nor,e.uv,e.col,e.aux,e.idx].map(e=>e.buffer)))};

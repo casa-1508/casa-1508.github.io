@@ -1,0 +1,1 @@
+import{n as e}from"./brain-DncY3B4s.js";var t=e((e,t)=>self.postMessage(e,t??[]));self.onmessage=e=>t(e.data);
