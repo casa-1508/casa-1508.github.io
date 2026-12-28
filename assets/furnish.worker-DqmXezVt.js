@@ -1,0 +1,1 @@
+import{n as e}from"./apart-Do8oi17J.js";import{Un as t}from"./kit-Bwc3Ar9O.js";self.onmessage=n=>{t(n.data).then(()=>{let{parcel:t,move:r}=e(n.data);self.postMessage(t,r)}).catch(e=>setTimeout(()=>{throw e}))},self.postMessage(`up`);
