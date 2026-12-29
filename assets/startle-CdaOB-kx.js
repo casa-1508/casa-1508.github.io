@@ -1,0 +1,1 @@
+var e=new Set,t=t=>{for(let n of[...e])n(t)},n=t=>(e.add(t),()=>{e.delete(t)}),r={on:!1};export{r as n,t as r,n as t};
