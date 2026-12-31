@@ -1,0 +1,1 @@
+import{X as e}from"./three-BtgIW-13.js";var t=(e,t,n)=>{let r=e.camera.position;return Math.hypot(t-r.x,n-r.y)},n=(e,n,r)=>t(e,n,r)*Math.min(1,Math.tan(e.camera.fov*Math.PI/360)/.46),r=(t,n)=>{let r=new e;for(let e in t.attributes)r.setAttribute(e,t.attributes[e]);return r.setIndex(n),r.boundingSphere=t.boundingSphere,r};export{t as n,r,n as t};

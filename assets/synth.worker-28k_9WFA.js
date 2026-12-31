@@ -1,0 +1,1 @@
+import{n as e,t}from"./synth-p2oqXgVf.js";var n=(e,t)=>self.postMessage(e,t.map(e=>e.buffer));self.onmessage=({data:r})=>{if(`echo`in r){let e=t(r.echo);n({echo:e},e)}else for(let t of r){let r=e(t.name,t.rate,t.on,t.version);n({key:t.key,d:r},[r])}};
