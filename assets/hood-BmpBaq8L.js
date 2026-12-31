@@ -1,0 +1,1 @@
+var e=e=>e.core??e.hood;function t(e){let t=e.changes?.()??0;return()=>{let n=e.changes?.()??0;return n!==t&&(t=n,!0)}}var n=null,r=new Set;function i(e){n=e;for(let t of[...r])t(e)}function a(e){return r.add(e),n&&e(n),()=>{r.delete(e)}}export{a as i,t as n,i as r,e as t};

@@ -1,0 +1,1 @@
+var e=e=>typeof e.away==`number`,t={draw:null};function n(e,t){e.clear();for(let n of t)for(let[t,r]of n)e.set(t,r)}export{e as n,n as r,t};

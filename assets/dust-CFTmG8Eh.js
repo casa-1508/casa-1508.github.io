@@ -1,0 +1,1 @@
+var e=e=>.2126*e[0]+.7152*e[1]+.0722*e[2],t=.814,n=.0213,r=(e,t,n)=>{let r=Math.max(0,Math.min(1,(n-e)/(t-e)));return r*r*(3-2*r)},i=.84;function a(a,o=1){if(Math.round(o)===7)return a.map(e=>e*i);let s=(a[0]+a[1]+a[2])/3,c=r(.3,.5,s),l=t+.072*c+n/Math.max(.004,e(a))*(.07+.93*r(.004,.05,s))*(1-c);return a.map(e=>e*l)}export{e as n,a as r,i as t};
