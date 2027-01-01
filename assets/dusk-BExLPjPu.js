@@ -1,0 +1,1 @@
+var e={sunset:.86,night:.7},t=t=>e[t]??0,n=e=>e>.6?e*.3:e,r={value:1};export{t as n,n as r,r as t};
