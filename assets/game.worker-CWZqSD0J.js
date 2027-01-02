@@ -1,0 +1,1 @@
+import{t as e}from"./service-Ds8Dj3io.js";var t=e(e=>self.postMessage(e));self.onmessage=e=>t(e.data);
